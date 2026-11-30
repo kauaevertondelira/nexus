@@ -316,3 +316,11 @@ html.lenis,html.lenis body{height:auto}
 .hero-image-label a{text-decoration:underline;text-underline-offset:3px}.hero-image-label a:hover{color:#fff}
 
 .module-row{transition:color var(--motion-fast)}.module-row:hover{padding-left:0}
+
+/* Bloco final: botão de chamada maior, com seta que avança no hover. */
+.landing-end .btn{min-height:64px;padding:18px 34px;font-size:1.125rem;font-weight:600;gap:12px;letter-spacing:-.01em}
+.landing-end .btn .icon{width:22px;height:22px;transition:transform var(--motion-fast,.2s)}
+.landing-end .btn:hover .icon{transform:translateX(4px)}
+.landing-end .btn:active{transform:scale(.98)}
+[data-motion=reduced] .landing-end .btn:hover .icon,[data-motion=reduced] .landing-end .btn:active{transform:none}
+@media(max-width:780px){.landing-end .btn{width:100%;min-height:58px;font-size:1.0625rem}}
