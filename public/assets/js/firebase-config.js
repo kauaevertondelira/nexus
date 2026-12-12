@@ -1,7 +1,7 @@
 /* Configuração pública do aplicativo Web, preservada do ZIP original.
    O acesso aos dados é protegido pelas regras, nunca por esta chave pública. */
 window.NEXUS_FIREBASE_CONFIG = Object.freeze({
-  apiKey: 'AIzaSyD6gj_6e0WuGr6C_hJDkXBK7cI2EopWV1s',
+  apiKey: '',
   authDomain: 'nexus-iot-senai.firebaseapp.com',
   databaseURL: 'https://nexus-iot-senai-default-rtdb.firebaseio.com',
   projectId: 'nexus-iot-senai',
